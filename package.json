@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "accessibility": "^6.1.0",
+    "express": "^5.2.1",
+    "one-liner-joke": "^1.2.2"
+  }
+}
